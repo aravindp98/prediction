@@ -1,0 +1,4 @@
+[core]
+    remote = winepre
+['remote "winepre"']
+    url = s3://mlops-demo-s3-2001
